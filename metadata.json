@@ -1,0 +1,8 @@
+{
+  "name": "Saare Jam",
+  "description": "Plateforme de gestion immobilière locale et diaspora au Cameroun : suivi des loyers, quittances numériques, locataires, compteurs Eneo/Camwater, maintenance et rapports mensuels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
